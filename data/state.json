@@ -131138,7 +131138,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "cc87885a84795127182868e6": {
       "priority": "P4",
@@ -131176,7 +131176,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "f8aaabc5764e28ae9768d606": {
       "priority": "P4",
@@ -131214,7 +131214,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "5663f2c950a10c80fe6fdd9d": {
       "priority": "P3",
@@ -131420,7 +131420,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "6a2e71d5858ff01c2d99c714": {
       "priority": "P1",
@@ -131456,7 +131456,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "2181fa9b0715125847c6a324": {
       "priority": "P3",
@@ -131492,7 +131492,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "a617b2e29da68d106a9bc943": {
       "priority": "P4",
@@ -131530,7 +131530,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "ef14da454c7801c559d23df7": {
       "priority": "P4",
@@ -131566,7 +131566,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     },
     "88f46b0da1837b4e29822fbf": {
       "priority": "P4",
@@ -131603,7 +131603,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-10T13:02:46.460055+00:00"
     }
   },
   "last_attempt": "2026-12-10T13:02:41.319438+00:00",
@@ -131939,6 +131939,6 @@
   ],
   "last_new_count": 9,
   "last_success": "2026-12-10T13:02:41.319438+00:00",
-  "last_email_sent": "2026-12-09T13:02:39.166107+00:00",
+  "last_email_sent": "2026-12-10T13:02:46.460055+00:00",
   "last_closed_count": 45
 }
