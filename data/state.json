@@ -136436,7 +136436,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "02c2976a3ef4dd99455253ad": {
       "priority": "P4",
@@ -136474,7 +136474,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "efe234addfbbe132b5bd07ca": {
       "priority": "P0",
@@ -136510,7 +136510,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "0c39c3afbe431f11bc8afdbc": {
       "priority": "P2",
@@ -136546,7 +136546,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "5ae8de8fcb3bbcf657baa647": {
       "priority": "P4",
@@ -136626,7 +136626,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "79749d68ece51f9a4ea89120": {
       "priority": "P4",
@@ -136664,7 +136664,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "9e160a3b013fefa0899643ab": {
       "priority": "P1",
@@ -136702,7 +136702,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "6dbba39cc33c55ce91138c31": {
       "priority": "P2",
@@ -136740,7 +136740,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-19T13:02:07.388829+00:00"
     },
     "34060c83231a234e61d1512c": {
       "priority": "P2",
@@ -137160,6 +137160,6 @@
   ],
   "last_new_count": 8,
   "last_success": "2026-12-19T13:02:03.088584+00:00",
-  "last_email_sent": "2026-12-18T13:02:05.929199+00:00",
+  "last_email_sent": "2026-12-19T13:02:07.388829+00:00",
   "last_closed_count": 13
 }
