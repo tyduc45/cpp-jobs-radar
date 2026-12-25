@@ -139476,7 +139476,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2026-12-25T13:02:17.304341+00:00"
     }
   },
   "last_attempt": "2026-12-25T13:02:13.736274+00:00",
@@ -139812,6 +139812,6 @@
   ],
   "last_new_count": 1,
   "last_success": "2026-12-25T13:02:13.736274+00:00",
-  "last_email_sent": "2026-12-24T13:02:32.360238+00:00",
+  "last_email_sent": "2026-12-25T13:02:17.304341+00:00",
   "last_closed_count": 5
 }
