@@ -140900,7 +140900,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2027-01-01T13:02:06.481607+00:00"
     },
     "1b7ca2ae9884517409d0e826": {
       "priority": "P2",
@@ -140938,7 +140938,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2027-01-01T13:02:06.481607+00:00"
     },
     "469d238467ccabd5221435b2": {
       "priority": "P3",
@@ -140976,7 +140976,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2027-01-01T13:02:06.481607+00:00"
     },
     "42ee83fa20bb29db2be485f9": {
       "priority": "P3",
@@ -141014,7 +141014,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2027-01-01T13:02:06.481607+00:00"
     },
     "618c686c198012c89246c7fd": {
       "priority": "P3",
@@ -141052,7 +141052,7 @@
       "misses": 0,
       "closed_at": null,
       "closure_reason": null,
-      "notified_at": null
+      "notified_at": "2027-01-01T13:02:06.481607+00:00"
     },
     "19c2cddee033f6ee384f7912": {
       "priority": "P2",
@@ -141472,6 +141472,6 @@
   ],
   "last_new_count": 5,
   "last_success": "2027-01-01T13:02:02.525624+00:00",
-  "last_email_sent": "2026-12-30T13:02:11.320079+00:00",
+  "last_email_sent": "2027-01-01T13:02:06.481607+00:00",
   "last_closed_count": 7
 }
